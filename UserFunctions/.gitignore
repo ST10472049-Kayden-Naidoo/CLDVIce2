@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+.localhistory/
+*.user
+*.suo
+settings.json
+.local.settings.json
+
+# Postman
+postman/
